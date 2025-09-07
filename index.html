@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>Lac Nav – GPS marin (web)</title>
+  <link href="https://unpkg.com/maplibre-gl@3.6.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="map"></div>
+
+  <div id="topHud" class="card">
+    <div class="item">
+      <div class="label">Vitesse</div>
+      <div class="value"><span id="speed">—</span> <small>km/h</small></div>
+    </div>
+    <div class="item">
+      <div class="label">Cap</div>
+      <div class="value"><span id="bearing">—</span> <small>°</small></div>
+    </div>
+    <div class="item" id="wpDistBox" style="display:none;">
+      <div class="label">Dist WP</div>
+      <div class="value"><span id="wpDist">—</span> <small>m</small></div>
+    </div>
+    <div class="item" id="wpBrgBox" style="display:none;">
+      <div class="label">Relèv.</div>
+      <div class="value"><span id="wpBrg">—</span> <small>°</small></div>
+    </div>
+  </div>
+
+  <div id="bottomBar">
+    <button id="btnClearWp">Effacer WP</button>
+    <button id="btnMyPos">Ma position</button>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="https://unpkg.com/maplibre-gl@3.6.1/dist/maplibre-gl.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

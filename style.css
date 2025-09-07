@@ -1,0 +1,30 @@
+html, body, #map { height: 100%; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; background:#f5f5f5; }
+.card {
+  position: absolute; top: 12px; left: 12px; right: 12px;
+  display: flex; gap: 10px; justify-content: space-between;
+  background: rgba(255,255,255,0.95); border-radius: 12px;
+  padding: 8px 12px; box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+}
+.card .item { display:flex; flex-direction: column; min-width: 80px; }
+.card .label { font-size: 12px; color: #666; }
+.card .value { font-size: 22px; font-weight: 700; color: #111; }
+#bottomBar {
+  position: absolute; left: 12px; right: 12px; bottom: 16px;
+  display: flex; gap: 10px; justify-content: center;
+}
+#bottomBar button {
+  padding: 10px 12px; border: none; border-radius: 10px;
+  background: #0b5fff; color: white; font-weight: 700;
+  box-shadow: 0 6px 20px rgba(11,95,255,0.3);
+}
+#bottomBar button:active { transform: translateY(1px); }
+.toast {
+  position: absolute; left: 50%; transform: translateX(-50%);
+  bottom: 80px; background: rgba(0,0,0,0.85); color: #fff;
+  padding: 10px 14px; border-radius: 10px; font-size: 14px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+.maplibregl-ctrl-bottom-left, .maplibregl-ctrl-bottom-right { margin-bottom: 64px; } /* avoid bottom bar */
+
+#map { min-height: 100vh; }
